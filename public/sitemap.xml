@@ -3,24 +3,33 @@
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>http://localhost:1313/blog/</loc>
-    <lastmod>2026-11-22T00:00:00-03:00</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/</loc>
-    <lastmod>2026-11-22T00:00:00-03:00</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/blog/resenhas/2026-11-22-meio-ano-com-thumb-key/</loc>
-    <lastmod>2026-11-22T00:00:00-03:00</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/blog/categories/resenhas/</loc>
-    <lastmod>2026-11-22T00:00:00-03:00</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/blog/tags/tecnologia/</loc>
-    <lastmod>2026-11-22T00:00:00-03:00</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/blog/cronicas/2026-10-15-15-de-outubro-dia-dos-professores/</loc>
-    <lastmod>2026-10-15T00:00:00-03:00</lastmod>
+    <lastmod>2026-12-31T00:00:00-03:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/blog/categories/cr%C3%B4nicas/</loc>
+    <lastmod>2026-12-31T00:00:00-03:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/blog/tags/filmes/</loc>
+    <lastmod>2026-12-31T00:00:00-03:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/</loc>
+    <lastmod>2026-12-31T00:00:00-03:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/blog/tags/leituras/</loc>
+    <lastmod>2026-12-31T00:00:00-03:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/blog/cronicas/2026-12-31-retrospectiva-2026-leituras-e-afins/</loc>
+    <lastmod>2026-12-31T00:00:00-03:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/blog/resenhas/2026-11-22-meio-ano-com-thumb-key/</loc>
+    <lastmod>2026-11-23T00:00:00-03:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/blog/categories/resenhas/</loc>
+    <lastmod>2026-11-23T00:00:00-03:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/blog/tags/tecnologia/</loc>
+    <lastmod>2026-11-23T00:00:00-03:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/blog/cronicas/2026-10-15-15-de-outubro-dia-dos-professores/</loc>
     <lastmod>2026-10-15T00:00:00-03:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/blog/tags/reflex%C3%B5es/</loc>
@@ -62,9 +71,6 @@
     <loc>http://localhost:1313/blog/ensaios/2026-02-23-mulheres-no-desenho-urbano-de-sao-paulo/</loc>
     <lastmod>2026-02-23T00:00:00-03:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/blog/tags/leituras/</loc>
-    <lastmod>2026-02-05T00:00:00-03:00</lastmod>
-  </url><url>
     <loc>http://localhost:1313/blog/resenhas/2026-02-05-resenha-de-saideira-2024/</loc>
     <lastmod>2026-02-05T00:00:00-03:00</lastmod>
   </url><url>
@@ -73,9 +79,6 @@
   </url><url>
     <loc>http://localhost:1313/blog/cronicas/2026-01-13-faxina-digital-e-a-importancia-do-apagar/</loc>
     <lastmod>2026-01-13T00:00:00-03:00</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/blog/tags/filmes/</loc>
-    <lastmod>2025-12-31T00:00:00-03:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/blog/cronicas/2025-12-31-retrospectiva-leituras-e-filmes/</loc>
     <lastmod>2025-12-31T00:00:00-03:00</lastmod>
@@ -352,6 +355,9 @@
   </url><url>
     <loc>http://localhost:1313/blog/cronicas/2022-10-29-bolsonaro-e-treze/</loc>
     <lastmod>2022-10-29T00:00:00-03:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/projetos/guaicurus/</loc>
+    <lastmod>2022-07-28T00:00:00-03:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/projetos/tipografias-temporais/</loc>
     <lastmod>2022-05-28T00:00:00-03:00</lastmod>

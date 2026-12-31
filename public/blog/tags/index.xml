@@ -6,12 +6,26 @@
     <description>Recent content in Etiquetas on Daniely Silva</description>
     <generator>Hugo</generator>
     <language>pt-br</language>
-    <lastBuildDate>Sun, 22 Nov 2026 00:00:00 -0300</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 00:00:00 -0300</lastBuildDate>
     <atom:link href="http://localhost:1313/blog/tags/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Filmes</title>
+      <link>http://localhost:1313/blog/tags/filmes/</link>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 -0300</pubDate>
+      <guid>http://localhost:1313/blog/tags/filmes/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Leituras</title>
+      <link>http://localhost:1313/blog/tags/leituras/</link>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 -0300</pubDate>
+      <guid>http://localhost:1313/blog/tags/leituras/</guid>
+      <description></description>
+    </item>
     <item>
       <title>Tecnologia</title>
       <link>http://localhost:1313/blog/tags/tecnologia/</link>
-      <pubDate>Sun, 22 Nov 2026 00:00:00 -0300</pubDate>
+      <pubDate>Mon, 23 Nov 2026 00:00:00 -0300</pubDate>
       <guid>http://localhost:1313/blog/tags/tecnologia/</guid>
       <description></description>
     </item>
@@ -34,20 +48,6 @@
       <link>http://localhost:1313/blog/tags/fotografia/</link>
       <pubDate>Wed, 27 May 2026 21:24:35 -0300</pubDate>
       <guid>http://localhost:1313/blog/tags/fotografia/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Leituras</title>
-      <link>http://localhost:1313/blog/tags/leituras/</link>
-      <pubDate>Thu, 05 Feb 2026 00:00:00 -0300</pubDate>
-      <guid>http://localhost:1313/blog/tags/leituras/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Filmes</title>
-      <link>http://localhost:1313/blog/tags/filmes/</link>
-      <pubDate>Wed, 31 Dec 2025 00:00:00 -0300</pubDate>
-      <guid>http://localhost:1313/blog/tags/filmes/</guid>
       <description></description>
     </item>
     <item>

@@ -21,8 +21,9 @@ O mercado imobiliário é o primeiro a captar o recado. Por todos os lados, vemo
 Uma cidade é feita de camadas. Como esses antigos espaços, que já passaram por tantos ciclos urbanos, vão dialogar com a cidade daqui pra frente? Vão se renovar ou estarão fadados ao abandono? Mais gente pode lhes dar mais vida, mas mais gente apressada pode passar sem se dar conta de que está atravessando as páginas de um enorme livro arquitetônico.
 
 O tempo nos dará respostas, mas só se fizermos as perguntas corretas.
-
+<hr>
 <section class="poesia">
+
 **Soneto da Demolição**\
 Dói o peito cada demolição\
 Mas é toda mudança\
